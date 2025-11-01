@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Shri Vardhan K — Portfolio & Resume</title>
+
+<!-- Bootstrap & Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --primary:#0066ff;
+    --accent:#ff9f1c;
+    --muted:#6c757d;
+    --card:#ffffff;
+    --bg:#f4f7fb;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:#222;
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  /* NAV */
+  .navbar{
+    background:linear-gradient(90deg,var(--primary),#6610f2);
+  }
+  .navbar-brand{font-weight:700}
+  .nav-link { color: rgba(255,255,255,0.95) !important; }
+
+  /* HEADER */
+  header.hero{
+    text-align:center;
+    color:white;
+    padding:64px 20px;
+    background: linear-gradient(135deg,#0d6efd,#6610f2);
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero .profile-pic{
+    width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,0.18);
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+  }
+  header.hero h1{font-size:2.4rem;margin:.6rem 0 0.1rem}
+  header.hero p.lead{opacity:.95;margin-bottom:6px}
+
+  /* ACTIONS */
+  .hero-actions{margin-top:12px}
+  .btn-resume{
+    background: linear-gradient(90deg,var(--accent),#ffd166);
+    border:none;color:#111;font-weight:600;border-radius:30px;padding:10px 18px;
+    box-shadow:0 6px 18px rgba(255,159,28,0.18);
+  }
+  .btn-linkedin{background:#0a66c2;border-radius:30px;color:white;border:none;padding:10px 14px}
+
+  /* LAYOUT */
+  .container-lg{max-width:1100px}
+  section{padding:56px 0}
+  h2.section-title{color:var(--primary);font-weight:700;margin-bottom:18px;text-align:center}
+
+  /* CARDS */
+  .card{border-radius:12px;box-shadow:0 10px 30px rgba(14,20,30,0.06);border:0}
+  .card .card-body{padding:22px}
+
+  /* SKILLS */
+  .skill-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .skill-pill{background:linear-gradient(90deg,#f1f5ff,#fff);padding:8px 14px;border-radius:999px;color:#111;font-weight:600;box-shadow:0 6px 18px rgba(13,110,253,0.06)}
+  .skill-bar{height:10px;border-radius:10px;background:#e9eefc;overflow:hidden}
+  .skill-fill{height:100%;border-radius:10px;background:linear-gradient(90deg,var(--primary),#6610f2);transition:width 1s ease}
+
+  /* TIMELINE */
+  .timeline{position:relative;padding-left:18px}
+  .timeline:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:3px;background:linear-gradient(#ffd166,#0d6efd);border-radius:2px;opacity:.85}
+  .timeline-item{position:relative;margin-bottom:28px;padding-left:28px}
+  .timeline-item .dot{position:absolute;left:-5px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--primary);box-shadow:0 3px 8px rgba(0,0,0,0.08)}
+  .muted{color:var(--muted)}
+
+  /* PROJECTS GRID */
+  .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+
+  /* BADGES */
+  .badge-accent{background:linear-gradient(90deg,var(--accent),#ffd166);color:#111;padding:6px 10px;border-radius:8px;font-weight:600}
+
+  /* REVEAL ANIMATION */
+  .fade-up{opacity:0;transform:translateY(18px);transition:all .7s cubic-bezier(.2,.9,.3,1)}
+  .fade-up.show{opacity:1;transform:none}
+
+  /* FOOTER */
+  footer{background:#0f1723;color:#cbd5e1;padding:24px 0;text-align:center;font-size:.95rem}
+
+  /* RESPONSIVE TWEAKS */
+  @media (max-width:575px){
+    header.hero h1{font-size:1.6rem}
+    .profile-pic{width:110px;height:110px}
+  }
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container container-lg">
+    <a class="navbar-brand" href="#">ShriVardhan<span style="color:#ffc107">.Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certs">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container container-lg">
+    <img class="profile-pic" src="https://avatars.githubusercontent.com/u/139206066?v=4" alt="Shri Vardhan K">
+    <h1 id="greeting">Good Day 👋</h1>
+    <p class="lead mb-1">I'm <strong>Shri Vardhan K</strong> — Pre-Final Year CSE (Honours in Data Science), Full Stack & AI enthusiast.</p>
+    <p class="muted mb-2">Office Bearer, NSS Unit No.4 • Placement Student Representative • Virudhunagar</p>
+
+    <div class="hero-actions d-flex justify-content-center gap-3">
+      <!-- DOWNLOAD RESUME: points to uploaded PDF in the sandbox -->
+      <a class="btn btn-resume" href="sandbox:/mnt/data/6a4c3c7d-219e-4be1-a82b-e2977113e30d.pdf" download>
+        <i class="bi bi-download me-2"></i>Download Resume
+      </a>
+
+      <a class="btn btn-linkedin" href="https://www.linkedin.com/in/shrivardhan-kannan-a871ab327" target="_blank">
+        <i class="bi bi-linkedin me-2"></i>LinkedIn
+      </a>
+    </div>
+
+    <div id="clock" class="mt-3 muted" style="font-weight:600"></div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">About / Profile</h2>
+
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-7">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="mb-2">Profile Summary</h5>
+            <p class="muted">
+              I’m a 3rd-year Computer Science & Engineering student (Honours in Data Science) at Mepco Schlenk Engineering College, Sivakasi.
+              Passionate about AI/ML, RAG systems, and front-end development. Proficient in Python, R, Java, C, MySQL and building user-focused web interfaces.
+              Currently pursuing projects in Retrieval-Augmented Generation and full-stack applications; workplace-ready through internships and competitions.
+            </p>
+
+            <div class="mt-3">
+              <span class="badge-accent me-2">Office Bearer - NSS Unit No.4</span>
+              <span class="badge-accent">Placement Student Representative</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card">
+          <div class="card-body">
+            <h6 class="mb-3">Contact</h6>
+            <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i><strong>shrivardhankannan@gmail.com</strong></p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i><strong>+91 9442643899</strong></p>
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>4, Gurunathan Kovil Street, Virudhunagar</p>
+            <p class="mb-0"><i class="bi bi-link-45deg me-2"></i><a href="https://www.linkedin.com/in/shrivardhan-kannan-a871ab327" target="_blank">linkedin.com/in/shrivardhan-kannan-a871ab327</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="bg-light">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Skills & Strengths</h2>
+
+    <div class="card">
+      <div class="card-body">
+        <div class="skill-row mb-4 justify-content-center">
+          <!-- skill pills -->
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">R (Data Science)</span>
+          <span class="skill-pill">Java</span>
+          <span class="skill-pill">C</span>
+          <span class="skill-pill">HTML / CSS / JS</span>
+          <span class="skill-pill">MySQL / SQL</span>
+          <span class="skill-pill">Data Structures</span>
+          <span class="skill-pill">Algorithms</span>
+          <span class="skill-pill">AI / ML Concepts</span>
+          <span class="skill-pill">Full Stack Development</span>
+        </div>
+
+        <div class="row g-3">
+          <!-- Animated skill bars (values are illustrative) -->
+          <div class="col-md-6">
+            <h6>Python / ML</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="90%"></div></div>
+
+            <h6>Web (HTML/CSS/JS, Bootstrap)</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="85%"></div></div>
+
+            <h6>R (Data Science)</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="78%"></div></div>
+          </div>
+
+          <div class="col-md-6">
+            <h6>Java / C</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="75%"></div></div>
+
+            <h6>Databases (MySQL / Oracle)</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="80%"></div></div>
+
+            <h6>Problem Solving & DS</h6>
+            <div class="skill-bar mb-3"><div class="skill-fill" data-fill="82%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE & INTERNSHIP -->
+<section id="experience">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Experience & Internship</h2>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="mb-2">Kaavian Systems Pvt. Ltd.</h5>
+            <p class="muted mb-1"><strong>Python AI RAG Concept Intern</strong> — June 2025</p>
+            <p class="mb-0">Worked on Retrieval-Augmented Generation (RAG) concepts using Python: document retrieval, vector stores, prompt engineering, and integrating LLMs for context-aware responses. Gained hands-on experience with building pipelines for AI-driven Q&A systems.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="mb-2">Campus Roles & Activities</h5>
+            <p class="muted mb-1"><strong>NSS Unit No.4 — Office Bearer</strong></p>
+            <p class="muted mb-1"><strong>Placement Student Representative</strong></p>
+            <p class="mb-0">Conducted association events and awareness programs; coordinated volunteer activities and organized technical events that improved student engagement and placement readiness.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="bg-light">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Education</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card p-3">
+          <div class="card-body">
+            <h5>Mepco Schlenk Engineering College, Sivakasi</h5>
+            <p class="muted mb-1"><strong>B.E. — CSE (Honours in Data Science)</strong></p>
+            <p class="mb-0">2023 — 2027 (ongoing)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card p-3">
+          <div class="card-body">
+            <h5>Kshatriya Vidhyasala Centenary School</h5>
+            <p class="muted mb-1"><strong>AISSCE</strong></p>
+            <p class="mb-0">2009 — 2023</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Projects (Selected)</h2>
+
+    <div class="projects-grid">
+      <div class="card p-3">
+        <div class="card-body">
+          <h5>RAG-Based Chatbot (SEM 5)</h5>
+          <p class="muted">A Retrieval-Augmented Generation chatbot integrating a vector database and LLM to deliver context-aware, concise answers from domain datasets. Implemented retrieval pipelines and response generation to boost accuracy.</p>
+        </div>
+      </div>
+
+      <div class="card p-3">
+        <div class="card-body">
+          <h5>Examination Portal — Web Application (SEM 4)</h5>
+          <p class="muted">Built a web-based examination portal: student registration, question management, secure result generation with MySQL backend and responsive front-end for improved accessibility.</p>
+        </div>
+      </div>
+
+      <div class="card p-3">
+        <div class="card-body">
+          <h5>Examination Portal — Standalone App (SEM 3)</h5>
+          <p class="muted">Designed a Java standalone application for offline exam administration with GUI, student registration, question handling and automated result computation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" class="bg-light">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Certifications & Workshops</h2>
+
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="card p-3"><div class="card-body">
+          <h6>Notable Certifications</h6>
+          <ul class="mb-0">
+            <li>NPTEL — Programming in Modern C++</li>
+            <li>NPTEL — Getting Started with Competitive Programming</li>
+            <li>Infosys Springboard — 20+ courses</li>
+            <li>IBM — Building Successful LLM Applications: The Power of High-Quality Data (PALS 2024–25)</li>
+            <li>Meta — Generative AI (Course)</li>
+            <li>Cisco — Data Science Course</li>
+          </ul>
+        </div></div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card p-3"><div class="card-body">
+          <h6>Workshops & Events</h6>
+          <ul class="mb-0">
+            <li>GyanMitra — Building Scalable Full Stack Applications using Cloud</li>
+            <li>AI Conclave (MSEC & District Administration) — Participant</li>
+            <li>IEEE — English for Technical Professionals</li>
+            <li>Trinity College London — Grade 5 Spoken English (Distinction)</li>
+          </ul>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS & EVENTS -->
+<section id="achievements">
+  <div class="container container-lg fade-up">
+    <h2 class="section-title">Achievements & Competitive Events</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <h6>Techfusion ’24 — Winner</h6>
+        <p class="muted mb-1">Won first place at Techfusion 2024 for a competitive project submission.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <h6>Technoinnovate ’25 — Runner</h6>
+        <p class="muted mb-1">Runner-up at Technoinnovate 2025.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <h6>Kriya ’25 — Finalist</h6>
+        <p class="muted mb-1">Reached finals at Kriya 2025.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <h6>Smart India Hackathon (SIH) — 2024 & 2025</h6>
+        <p class="muted mb-0">Participated in SIH 2024 & 2025.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADDITIONAL MINI PROJECTS / DETAILS -->
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container container-lg fade-up text-center">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="muted">Interested in collaborating or hiring? Send me a message and I’ll get back to you.</p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card p-3">
+          <div class="card-body">
+            <form id="contactForm">
+              <div class="row g-2">
+                <div class="col-md-6">
+                  <input class="form-control" id="cf-name" placeholder="Your name" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control" id="cf-email" type="email" placeholder="Your email" required>
+                </div>
+                <div class="col-12">
+                  <textarea class="form-control" id="cf-message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <div class="col-12 text-end">
+                  <button class="btn btn-primary" type="submit"><i class="bi bi-envelope-fill me-2"></i>Send Message</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="mt-3 text-start muted">
+              <p class="mb-0"><strong>Email:</strong> shrivardhankannan@gmail.com</p>
+              <p class="mb-0"><strong>Phone:</strong> +91 9442643899</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container container-lg">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div>© 2025 <strong>Shri Vardhan K</strong> • Mepco Schlenk Engineering College</div>
+      <div class="muted">Designed with ❤️ using HTML5, CSS3, Bootstrap & jQuery</div>
+    </div>
+  </div>
+</footer>
+
+<!-- PROJECT DETAIL MODAL (reusable) -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="projectModalTitle">Project</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="projectModalBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+  // Live clock
+  function updateClock(){
+    document.getElementById('clock').textContent = new Date().toLocaleTimeString();
+  }
+  setInterval(updateClock,1000); updateClock();
+
+  // Greeting
+  function setGreeting(){
+    const h = new Date().getHours();
+    let txt = 'Welcome';
+    if(h<12) txt='Good Morning ☀️';
+    else if(h<18) txt='Good Afternoon 🌤️';
+    else txt='Good Evening 🌙';
+    document.getElementById('greeting').textContent = txt;
+  }
+  setGreeting();
+
+  // Reveal on scroll
+  function revealOnScroll(){
+    document.querySelectorAll('.fade-up').forEach(el=>{
+      const rect = el.getBoundingClientRect();
+      if(rect.top < (window.innerHeight - 100)) el.classList.add('show');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', function(){
+    // animate skill bars
+    document.querySelectorAll('.skill-fill').forEach(el=>{
+      const w = el.getAttribute('data-fill') || '70%';
+      setTimeout(()=> el.style.width = w, 350);
+    });
+    revealOnScroll();
+  });
+
+  // Project modal - populate from cards (if needed)
+  $(document).on('click','[data-project-title]',function(){
+    const t = $(this).data('project-title');
+    const d = $(this).data('project-desc');
+    $('#projectModalTitle').text(t);
+    $('#projectModalBody').text(d);
+    new bootstrap.Modal($('#projectModal')[0]).show();
+  });
+
+  // Contact form (simple client-side)
+  $('#contactForm').on('submit', function(e){
+    e.preventDefault();
+    const name = $('#cf-name').val().trim();
+    const email = $('#cf-email').val().trim();
+    const msg = $('#cf-message').val().trim();
+    if(!name || !email || !msg){ alert('Please fill all fields'); return; }
+    // simulate send
+    alert('Thanks ' + name + '! Your message was sent.');
+    this.reset();
+  });
+
+  // Populate project modal links for the projects grid (already visible). Example to open more details, you could add buttons with data-project-title/data-project-desc attributes.
+</script>
+</body>
+</html>
